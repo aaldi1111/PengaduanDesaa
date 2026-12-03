@@ -1,6 +1,12 @@
 package com.mycompany.pengaduandesaa;
 
-public class Pengguna {
+/**
+ * Superclass: data umum semua pengguna sistem.
+ * Atribut private (encapsulation), diakses lewat getter/setter.
+ */
+public class Pengguna implements java.io.Serializable {
+    private static final long serialVersionUID = 1L;
+
     private String nik;
     private String nama;
     private String password;

@@ -1,6 +1,9 @@
 package com.mycompany.pengaduandesaa;
 
-public class Pengaduan {
+/** Class untuk satu laporan pengaduan/aspirasi. */
+public class Pengaduan implements java.io.Serializable {
+    private static final long serialVersionUID = 1L;
+
     public static final String MENUNGGU = "Menunggu Verifikasi";
     public static final String DIVERIFIKASI = "Diverifikasi";
     public static final String DITOLAK = "Ditolak";
